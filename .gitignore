@@ -1,0 +1,83 @@
+# ==============================
+# PYTHON / QT PROJECT IGNORE
+# ==============================
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv*/
+.env/
+venv310/
+.venv/
+# Build artifacts
+dist/
+build/
+*.spec
+
+# Installer output
+installer/Output/
+
+# Logs / temp / automatic files
+*.log
+*.tmp
+*.bak
+*.orig
+
+# ==============================
+# DO NOT TRACK AI MODELS
+# ==============================
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# ==============================
+# DO NOT TRACK IMAGES
+# ==============================
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Optional: keep only icons if needed
+!assets/*.ico
+
+# ==============================
+# DO NOT TRACK .txt FILES
+# ==============================
+*.txt
+
+# ==============================
+# DO NOT TRACK MARKDOWN FILES
+# (YOUR REQUIREMENT: DO NOT TRACK .md)
+# ==============================
+*.md
+
+# ==============================
+# SQL DUMPS/EXPORTS
+# (Allow schema.sql ONLY)
+# ==============================
+*.sql
+!backend/schema.sql
+!backend/current_schema.sql
+
+# ==============================
+# IDE / OS FILES
+# ==============================
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# ==============================
+# TEST SCRIPTS YOU DON'T WANT IN COMMIT
+# ==============================
+test_cam.py
+test_timezone_fix.py
+test_token_employee.py
+test.png

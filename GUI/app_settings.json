@@ -1,0 +1,8 @@
+{
+    "yolo_confidence": 2,
+    "ocr_confidence": 1,
+    "yolo_interval_s": 5,
+    "ocr_interval_s": 2,
+    "data_retention_days": 3,
+    "high_risk_threshold": 3
+}
